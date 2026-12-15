@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Origem-Google%20Drive-4285F4?style=flat&logo=googledrive&logoColor=white" alt="Importado do Google Drive">
   <img src="https://img.shields.io/badge/Ano-2022-1F6FEB?style=flat" alt="Ano: 2022">
   <img src="https://img.shields.io/badge/FECAP-Tecnico%20em%20Informatica-E30613?style=flat" alt="FECAP">
+  <img src="https://img.shields.io/badge/VB.NET-WinForms-512BD4?style=flat&logo=dotnet&logoColor=white" alt="VB.NET">
   <img src="https://img.shields.io/badge/Status-Ativo-2EA043?style=flat" alt="Status: Ativo">
 </p>
 
@@ -30,10 +31,8 @@ Desafio de LPI em VB.NET (Windows Forms) - projeto "Desafio LPI" (form1). Aplica
 
 ## Conteudo
 
-- `Desafio LPI/` - solucao `form1.sln` e projeto WinForms VB.NET (Form1, Form2, Lista, frmavatares, My Project)
-- `form1.zip` - pacote original
-
-(Importacao do codigo-fonte pendente: arquivos estavam apenas na nuvem no OneDrive no momento da organizacao. Repositorio criado para registrar e separar este projeto.)
+- `Desafio-LPI/form1.sln` - solucao Visual Studio
+- `Desafio-LPI/form1/` - projeto WinForms VB.NET (Form1, Form2, Lista, frmavatares, My Project)
 
 ## Tecnologias
 
@@ -46,7 +45,7 @@ Desafio de LPI em VB.NET (Windows Forms) - projeto "Desafio LPI" (form1). Aplica
 ## Como usar
 
 ```text
-Abra a solucao form1.sln no Visual Studio (Windows) e execute o projeto.
+Abra a solucao Desafio-LPI/form1.sln no Visual Studio (Windows) e execute o projeto.
 ```
 
 ## Contexto
